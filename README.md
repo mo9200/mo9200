@@ -41,4 +41,23 @@ Mein Fokus: KI so einsetzen, dass sie echte Arbeit abnimmt – mit wiederverwend
 
 ---
 
+<details>
+<summary>🇬🇧 <b>In English</b></summary>
+
+<br>
+
+**I build AI workflows, agents and skills for marketing, consulting and content.**
+MBA Digital & Media Management · B.Sc. Computer Science & Engineering
+
+I use AI to take real work off people's plates: reusable **skills** instead of one-off prompts, **agents with fixed roles**, and **pipelines** that run from idea to finished result – with review steps before anything ships.
+
+- **Content Engine** – agentic pipeline from idea to finished short video: sourced research, hook, script, AI voice, rendering, compliance check, publishing package
+- **Review council** – specialised agents (facts, script, visuals, legal) check every output before release
+- **Security & governance** – secret scan before every commit, vetting of every extension, AI labelling under the EU AI Act, C2PA provenance
+- **AI enablement** – learning platform, custom GPTs and lunch & learns to make AI usable for teams
+
+More: [my AI setup](https://github.com/mo9200/claude-ai-workflows) · [profile & CV](https://mo9200.github.io/aria-moniat/) · [LinkedIn](https://www.linkedin.com/in/aria-moniat)
+
+</details>
+
 📫 Offen für Gespräche über KI-Enablement, agentische Workflows und Automatisierung – am besten über [LinkedIn](https://www.linkedin.com/in/aria-moniat).
